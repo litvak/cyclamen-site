@@ -61,6 +61,8 @@ Before deploying:
 3. `privacy.html` ("Chapter wishlist" section) names Buttondown as the
    processor and says it measures opens and clicks. If you switch tracking
    off, or move the list to another service, update that section first.
+4. The policy also promises that unconfirmed sign-ups are deleted at least
+   every 30 days: clear the "unactivated" subscribers in Buttondown monthly.
 
 ## Keeping the privacy policy honest
 
