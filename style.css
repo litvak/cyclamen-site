@@ -404,6 +404,93 @@ li { margin: 6px 0; }
   margin: 18px 0;
 }
 
+/* --- Wishlist: sign-up form and type-only chapter cards --- */
+.signup {
+  margin: 8px 0 0;
+  padding: clamp(20px, 4vw, 28px);
+  background: var(--band);
+  border-radius: 14px;
+}
+.signup label {
+  display: block;
+  margin: 0 0 8px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.signup-row { display: flex; flex-wrap: wrap; gap: 10px; }
+.signup input[type="email"] {
+  flex: 1 1 14rem;
+  min-width: 0;
+  padding: 12px 18px;
+  font: 400 17px/1.3 var(--text);
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--hairline);
+  border-radius: 999px;
+}
+.signup input[type="email"]:focus {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+.signup .cta { margin: 0; flex: 0 0 auto; font-family: var(--text); cursor: pointer; }
+.signup-fine { margin: 14px 0 0; font-size: 14px; color: var(--muted); }
+
+.wrap > .chapters { max-width: none; }
+.chapters {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 32px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+}
+@media (min-width: 640px) {
+  .chapters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.chapter {
+  margin: 0;
+  padding: 22px 22px 20px;
+  background: var(--card);
+  color: var(--card-ink);
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.chapter h3 {
+  margin: 0 0 10px;
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: clamp(26px, 6vw, 32px);
+  line-height: 1;
+  letter-spacing: -0.03em;
+  word-spacing: 0.08em;
+  color: var(--card-ink);
+}
+.chapter p { margin: 0 0 16px; font-size: 16px; }
+.chapter .chapter-region {
+  margin: 0 0 10px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--card-muted);
+}
+.chapter-status {
+  margin-top: auto;
+  padding: 4px 11px 3px;
+  border: 1px solid var(--card-line);
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--card-muted);
+}
+
 /* --- Site footer --- */
 .site-footer {
   border-top: 1px solid var(--hairline);
