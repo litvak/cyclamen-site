@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy | Flat Peaks</title>
-<meta name="description" content="What Flat Peaks collects by default (nothing) and what its optional, off-able crash reporting sends when you leave it on.">
+<meta name="description" content="What Flat Peaks keeps on your device, what its optional Crash reports and Usage stats features send, and the choices you have.">
 <link rel="icon" href="/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
@@ -33,89 +33,130 @@
   <h1 class="wordmark">Flat Peaks</h1>
   <p class="tagline">Privacy Policy</p>
 
-  <p class="updated">Last revised 5 December 2026.</p>
+  <p class="updated">Last updated: [DATE OF PUBLISHING]</p>
 
   <p class="lede">
-    Flat Peaks, published by Cyclamen Studio, does not collect personal data, run
-    ads, or track you. There is no account to create and no server the game talks
-    to during play. The one exception is an optional crash-reporting feature,
-    off in one tap, described below. If you buy a chapter, the payment is
-    handled by Google Play, not by us; see "In-app purchases" below.
-    Separately from the game, if you join the chapter wishlist on this
-    website, we keep the email address you give us; see "Chapter wishlist"
-    below.
+    Flat Peaks is made by Cyclamen Games ([LEGAL NAME AND COUNTRY OF THE
+    PUBLISHER]). This page explains what information the game uses, what
+    leaves your device, and the choices you have.
+  </p>
+  <p>
+    Questions: <a href="mailto:support@cyclamen-games.com">support@cyclamen-games.com</a>.
   </p>
 
-  <h2>What we collect by default</h2>
+  <h2>In short</h2>
+  <ul>
+    <li>There is no account, no sign-in, no ads and no advertising id.</li>
+    <li>Your game is saved on your device.</li>
+    <li>
+      Two optional features can send data off your device, and both have a
+      switch in Settings:
+      <ul>
+        <li><strong>Crash reports</strong> (on unless you turn them off) send
+          error details to Sentry.</li>
+        <li><strong>Usage stats</strong> (off unless you turn them on) send
+          gameplay events to PostHog.</li>
+      </ul>
+    </li>
+    <li>Neither feature collects your name, email, contacts, location or any
+      hardware id.</li>
+  </ul>
   <p>
-    Nothing. Flat Peaks contains no advertising SDKs, no behavioural analytics,
-    and no third-party trackers. It does not know your level progression, your
-    session length, or anything else about how you play.
+    If you buy a chapter, the payment is handled by Google Play, not by us; see
+    "In-app purchases" below. Separately from the game, if you join the chapter
+    wishlist on this website, we keep the email address you give us; see
+    "Chapter wishlist" below.
   </p>
 
-  <h2>Crash and error reporting</h2>
+  <h2>What stays on your device</h2>
   <p>
-    Flat Peaks can optionally report crashes and errors to <strong>Sentry</strong>
-    (Functional Software, Inc.), a third-party error-monitoring service, so bugs
-    that would otherwise fail silently on your device can get fixed. This exists
-    to report on the game, not on you.
-  </p>
-  <p>
-    The setting lives under <strong>Settings &rarr; Crash reports</strong> and
-    defaults to on. Turn it off at any time and reporting stops immediately,
-    including for anything already queued to send.
-  </p>
-  <p>
-    When enabled, a report can include the error type, message and stack trace;
-    which part of the game it came from; the app version; and a random number
-    identifying the current play session's simulation (not linked to you, your
-    device, or any account &mdash; it exists so a report can be reproduced, not
-    so it can be traced back to a person). A report never includes your save
-    data, device identifiers, account information, or IP address (Sentry's IP
-    capture is switched off for this app).
-  </p>
-  <p>
-    Sentry retains error reports for our plan's default period (currently 90
-    days), after which they're deleted from Sentry's systems.
-  </p>
-  <p class="note">
-    Whether this feature is active in the specific copy of Flat Peaks you
-    installed depends on the build. The Data Safety section of this app's
-    Google Play listing states the current answer for the version you have.
+    Your saved game and your settings (language, sound, and your Crash reports
+    and Usage stats choices) are stored on your device. We cannot see them.
   </p>
 
-  <h2>What the game stores</h2>
+  <h2 id="crash-reports">Crash reports</h2>
   <p>
-    Your saved towns, settings and progress are written to local storage on your
-    own device. They are never uploaded. They are not backed up to us, because
-    there is no "us" to back them up to &mdash; we have no game servers.
+    <strong>What it does.</strong> When the game hits an error, it sends a
+    report to <strong>Sentry</strong> so we can find and fix the problem.
   </p>
   <p>
-    Uninstalling Flat Peaks deletes this data permanently. You can also clear it
-    from within the game at any time by starting a new game. Because the data never
-    leaves your device, there is nothing for us to delete on request.
+    <strong>What a report contains:</strong> the error message and where in
+    the game&rsquo;s code it happened; the game version; whether it is a
+    release or test build; a number that identifies the generated game world
+    (not you); and a few technical details such as which loading step failed
+    and how long it took.
+  </p>
+  <p>
+    <strong>What it does not contain:</strong> your IP address (our Sentry
+    project is set not to store it), your saved game, an account, or any id
+    that identifies you or your device. There are no performance traces and
+    no screen recordings.
+  </p>
+  <p>
+    <strong>Why (legal basis).</strong> Our legitimate interest in keeping the
+    game working. Because reports cannot identify you, we turn this on by
+    default. You can object at any time: turning
+    <strong>Settings &rarr; Crash reports</strong> off stops sending at once.
+  </p>
+  <p>
+    <strong>Who processes it.</strong> Sentry (Functional Software, Inc.), as
+    our service provider. Reports are kept for [SENTRY RETENTION PERIOD] and
+    then deleted.
   </p>
 
-  <h2>In-app purchases</h2>
+  <h2 id="usage-stats">Usage stats</h2>
   <p>
-    Flat Peaks is free. Premium chapters (Amalfi Cliffside, Aegean Ancient
-    Port, Tanzania Safari and Ladakh Mountains) can be bought once each as
-    one-time in-app purchases.
+    <strong>What it does.</strong> If you turn it on, the game sends short
+    gameplay events to <strong>PostHog</strong> so we can see which parts of
+    the game people enjoy and where they get stuck.
+  </p>
+  <p><strong>What it sends:</strong></p>
+  <ul>
+    <li>
+      <strong>Events</strong> such as: a session started or the game was
+      loaded; a story day or budget week ended, with simple totals (for
+      example buildings placed that day, income and expenses); a building was
+      placed or upgraded (which type); a crop was ready; a feature was
+      unlocked; an action was refused and the reason (for example &ldquo;cell
+      occupied&rdquo;); a save or load failed.
+    </li>
+    <li>
+      <strong>With each event:</strong> a random id the game creates when you
+      turn Usage stats on, a session id, the game version, the platform, and
+      the in-game day.
+    </li>
+  </ul>
+  <p>
+    <strong>What it does not send:</strong> your name, email, contacts,
+    location, saved game, IP address (our PostHog project discards it, and
+    location lookup is turned off), or any hardware or advertising id. The
+    random id is not linked to you, and we do not build profiles.
   </p>
   <p>
-    Payments are processed entirely by <strong>Google Play</strong> (and by
-    Apple's App Store, if an iOS version is released). We never receive your
-    card number or other payment details. Google provides us, as the
-    developer, with transaction records &mdash; such as the order number, the
-    product bought, the price and the country &mdash; which we use for
-    accounting, refunds and tax. How Google handles your payment information
-    is covered by Google's own privacy policy.
+    <strong>Why (legal basis).</strong> Your consent. Usage stats are
+    <strong>off</strong> until you turn them on in
+    <strong>Settings &rarr; Usage stats</strong>. The &ldquo;i&rdquo; next to
+    the switch opens this page.
   </p>
   <p>
-    The game keeps the list of chapters you own on your device, and checks
-    ownership with the Google Play app on that device. We run no purchase
-    server, and the game sends no purchase data to us or to any third party.
-    Chapters you own work offline.
+    <strong>Turning it off.</strong> Switching Usage stats off stops sending
+    at once, drops events not yet sent, and forgets the random id. If you turn
+    it on again later, a new id is created, so later events cannot be linked
+    to earlier ones.
+  </p>
+  <p>
+    <strong>Who processes it.</strong> PostHog, Inc., as our service provider,
+    on its EU cloud (servers in the European Union). Events are kept for
+    [POSTHOG RETENTION PERIOD] and then deleted.
+  </p>
+
+  <h2>Backups and new devices</h2>
+  <p>
+    If Android backup is on for your phone, Android may back up the
+    game&rsquo;s data, including your saved game and settings, to your Google
+    account. When you restore to a new phone, your Usage stats choice and its
+    random id come back with it. You can turn Usage stats off in Settings at
+    any time.
   </p>
 
   <h2 id="wishlist">Chapter wishlist</h2>
@@ -158,9 +199,9 @@
   <h2>Permissions</h2>
   <p>
     Flat Peaks requests the Android <code>INTERNET</code> permission. Its
-    only use is letting the optional crash reporting above reach Sentry when
-    that setting is turned on; with it off, the app makes no network requests
-    of its own. It also requests Google Play's billing permission
+    only use is letting the optional Crash reports and Usage stats features
+    above reach Sentry and PostHog when they are on. It also requests Google
+    Play&rsquo;s billing permission
     (<code>com.android.vending.BILLING</code>), which lets it ask the Google
     Play app on your device about chapter purchases.
   </p>
@@ -179,43 +220,43 @@
 
   <h2>Your rights</h2>
   <p>
-    Because Flat Peaks doesn't hold an account or a profile tied to you, there
-    is nothing on our side to look up, correct, or export by name. The
-    exceptions are the transaction records Google Play shares with us if you
-    buy a chapter (to ask about those, include your order number when you
-    write) and your email address if you joined the chapter wishlist, which
-    we can look up, export, correct, or delete on request.
-    If crash
-    reporting is on and you'd like anything already sent removed, or you have
-    any other question about your data under GDPR, UK GDPR, CCPA, or a similar
-    law, email <a href="mailto:support@cyclamen-games.com">support@cyclamen-games.com</a>
-    and we'll act on it. If you're in the EU or UK and unhappy with our
-    answer, you can also raise it with your local data protection authority.
+    You can turn either feature off at any time in Settings. Because we hold
+    no account or anything that identifies you, we cannot find
+    &ldquo;your&rdquo; data among what we receive, so we cannot look it up or
+    delete it per person; turning Usage stats off ends the link between you
+    and anything sent before.
+  </p>
+  <p>
+    The exceptions are the transaction records Google Play shares with us if
+    you buy a chapter (to ask about those, include your order number when you
+    write) and your email address if you joined the chapter wishlist, which we
+    can look up, export, correct, or delete on request.
+  </p>
+  <p>
+    If you are in the EU or UK you have the right to complain to your local
+    data protection authority. For anything else, write to
+    <a href="mailto:support@cyclamen-games.com">support@cyclamen-games.com</a>.
   </p>
 
   <h2>Children</h2>
   <p>
-    Flat Peaks is suitable for all ages and contains no user-to-user communication,
-    and no user-generated content. Chapter purchases are made through Google
-    Play, where parental approval and purchase controls apply, and a purchase
-    that is awaiting approval or payment unlocks only once the store confirms
-    it. The game itself does not collect data tied to
-    any person &mdash; including through the crash reporting above, which is not
-    linked to a device, account, or individual &mdash; so it does not knowingly
-    collect personal information from children, and is consistent with COPPA and
-    comparable children's privacy rules. The chapter wishlist on this website
-    is for people aged 13 and over; if you are under 13, please ask a parent
-    or guardian to sign up instead.
+    Flat Peaks is not directed at children, and the game is listed on Google
+    Play for ages 16 and up. We do not knowingly collect information from
+    anyone under 16.
+  </p>
+  <p>
+    Chapter purchases are made through Google Play, where parental approval
+    and purchase controls apply, and a purchase that is awaiting approval or
+    payment unlocks only once the store confirms it. The chapter wishlist on
+    this website is for people aged 13 and over; if you are under 13, please
+    ask a parent or guardian to sign up instead.
   </p>
 
-  <h2>Changes to this policy</h2>
+  <h2>Changes</h2>
   <p>
-    If what a crash report can contain changes, a different third-party
-    processor replaces Sentry, or anything else changes about what can leave
-    your device, this page is updated before that build is published, and the
-    revision date above changes with it. The same applies if what the chapter
-    wishlist collects changes, or a different service replaces Buttondown. The Data Safety declaration on this
-    app's Google Play listing always reflects the version you installed.
+    If this policy changes, we will update this page and the date at the top.
+    The same applies if what the chapter wishlist collects changes, or a
+    different service replaces Buttondown.
   </p>
 
   <h2>Contact</h2>
