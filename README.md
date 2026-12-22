@@ -1,4 +1,4 @@
-# Cyclamen Studio — marketing site
+# Cyclamen Games — marketing site
 
 Seven static pages, no build step, no JavaScript. `style.css` is shared.
 
