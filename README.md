@@ -66,19 +66,17 @@ Before deploying:
 
 ## Keeping the privacy policy honest
 
-`privacy.html` now describes the optional, opt-out crash reporting the game
-ships with (see its "Crash and error reporting" section) rather than asserting
-that nothing is ever collected — the in-game Settings screen has a visible
-"Crash reports" toggle regardless of whether a given build's `SENTRY_DSN` is
-set, so the policy has to hold either way.
+`privacy.html` describes two optional features: crash reports (Sentry, on by
+default) and usage stats (PostHog, off by default, players 16 and over). See its
+"Crash reports" and "Usage stats" sections. It promises to be updated before any
+game version that changes what can leave the device is published. `support.html`
+and `flat-peaks.html` summarise the same features, so change them together.
 
-What still depends on the actual build is the **Play Data Safety declaration**:
-if `SENTRY_DSN` is set as a repository secret in the game repo, the shipped
-build reports crashes remotely, and the Data Safety form must declare crash
-logs / diagnostics collection (see `docs/Telemetry.md` and
+The **Play Data Safety declaration** has to match the actual build: crash logs /
+diagnostics if it reports to Sentry, and gameplay activity plus the random
+analytics id if it offers usage stats (see `docs/Telemetry.md` and
 `docs/todo/PlayStoreDeploymentChecklist.md` §6 in the
-[FP-Game](https://github.com/litvak/fp-game) repo) before that build goes out.
-If it's ever unset again, update the declaration back.
+[FP-Game](https://github.com/litvak/fp-game) repo).
 
 ---
 *Cloudflare Pages deployment test — 2026-09-27*
