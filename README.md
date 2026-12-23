@@ -23,7 +23,7 @@ Artwork lives in `images/`: `flat-peaks.jpg` (game page), `flat-peaks-card.jpg`
 
 The game itself links to `privacy.html`, `terms.html`, and `licenses.html` from
 its in-app Settings screen (see `SettingsModal` in the
-[FP-Game](https://github.com/litvak/fp-game) repo) — keep these three page
+FP-Game repo) — keep these three page
 paths stable, since that's a hardcoded URL on the other side.
 
 ## Deploying to Cloudflare Pages
@@ -76,7 +76,7 @@ The **Play Data Safety declaration** has to match the actual build: crash logs /
 diagnostics if it reports to Sentry, and gameplay activity plus the random
 analytics id if it offers usage stats (see `docs/Telemetry.md` and
 `docs/todo/PlayStoreDeploymentChecklist.md` §6 in the
-[FP-Game](https://github.com/litvak/fp-game) repo).
+FP-Game repo).
 
 ---
 *Cloudflare Pages deployment test — 2026-09-27*
